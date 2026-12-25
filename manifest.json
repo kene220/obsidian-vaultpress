@@ -1,0 +1,11 @@
+{
+  "id": "vaultpress-publish",
+  "name": "VaultPress",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Compile notes to clean Substack/Beehiiv HTML, Astro/Hugo Markdown PRs, Ghost, and WordPress with idempotent updates.",
+  "author": "Veylunex",
+  "authorUrl": "https://tb.veylunex.com/store.html",
+  "fundingUrl": "https://tb.veylunex.com/store.html",
+  "isDesktopOnly": false
+}
